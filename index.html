@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INKWELL — Tattoo Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,300;0,400;1,300;1,400&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- CUSTOM CURSOR -->
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="#" class="nav-logo">
+        <span class="nav-logo-dot"></span>
+        INKWELL
+      </a>
+      <ul class="nav-links">
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#styles">Styles</a></li>
+        <li><a href="#artists">Artists</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#booking">Booking</a></li>
+      </ul>
+      <a href="#booking" class="nav-book">Book a Session</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-stripes"></div>
+      <div class="hero-bg-text">INKWELL</div>
+
+      <div class="hero-content">
+        <div class="hero-tag">
+          <div class="hero-tag-line"></div>
+          <span>Est. 2014 · Custom Tattoo Studio</span>
+        </div>
+        <h1 class="hero-title">
+          YOUR<br />
+          <span class="outline">SKIN</span><br />
+          <span class="red">OUR</span>&nbsp;ART
+        </h1>
+        <p class="hero-sub">
+          We don't do flash sheets. Every piece is a one-of-a-kind collaboration
+          between your vision and our artist's hand.
+        </p>
+        <div class="hero-ctas">
+          <a href="#gallery" class="btn-main">
+            View The Work
+            <span>→</span>
+          </a>
+          <a href="#booking" class="btn-ghost">Book a Session</a>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hstat">
+          <div class="hstat-num">2400+</div>
+          <div class="hstat-label">Pieces Inked</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">11</div>
+          <div class="hstat-label">Years in Business</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">8</div>
+          <div class="hstat-label">Resident Artists</div>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker">
+      <div class="ticker-track">
+        <span class="ticker-item"
+          >Fine Line <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Blackwork <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Traditional <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Realism <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Japanese <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Neo-Traditional <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Geometric <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Watercolor <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Trash Polka <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Micro Tattoos <span class="ticker-sep">✦</span></span
+        >
+        <!-- Duplicate -->
+        <span class="ticker-item"
+          >Fine Line <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Blackwork <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Traditional <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Realism <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Japanese <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Neo-Traditional <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Geometric <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Watercolor <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Trash Polka <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Micro Tattoos <span class="ticker-sep">✦</span></span
+        >
+      </div>
+    </div>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+      <div class="gallery-header reveal">
+        <div>
+          <div class="section-eyebrow">Portfolio</div>
+          <h2 class="section-title">THE<br /><span class="dim">WORK</span></h2>
+        </div>
+        <div class="gallery-header-right">
+          <div class="style-tabs">
+            <button class="tab active" onclick="filterGallery(this,'all')">
+              All
+            </button>
+            <button class="tab" onclick="filterGallery(this,'blackwork')">
+              Blackwork
+            </button>
+            <button class="tab" onclick="filterGallery(this,'realism')">
+              Realism
+            </button>
+            <button class="tab" onclick="filterGallery(this,'fine-line')">
+              Fine Line
+            </button>
+            <button class="tab" onclick="filterGallery(this,'japanese')">
+              Japanese
+            </button>
+          </div>
+          <a href="#booking" class="gallery-view-all">Book Your Piece →</a>
+        </div>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <div class="gitem" data-style="blackwork">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1590246814883-55516e088889?w=900&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Blackwork</div>
+            <div class="gname">Serpent & Bloom</div>
+            <div class="gartist">by Marcus Steele</div>
+          </div>
+        </div>
+        <div class="gitem" data-style="fine-line">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?w=600&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Fine Line</div>
+            <div class="gname">Celestial Map</div>
+            <div class="gartist">by Lena Voronova</div>
+          </div>
+        </div>
+        <div class="gitem" data-style="realism">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1610991090560-a9e0b9b74b52?w=700&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Realism</div>
+            <div class="gname">Portrait Study</div>
+            <div class="gartist">by Daniel Cruz</div>
+          </div>
+        </div>
+        <div class="gitem" data-style="japanese">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1598884289423-3f24c9f72f8e?w=600&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Japanese</div>
+            <div class="gname">Koi & Wave</div>
+            <div class="gartist">by Yuki Tanaka</div>
+          </div>
+        </div>
+        <div class="gitem" data-style="blackwork">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1564416217294-a9282cbfefbd?w=600&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Blackwork</div>
+            <div class="gname">Sacred Geometry</div>
+            <div class="gartist">by Marcus Steele</div>
+          </div>
+        </div>
+        <div class="gitem" data-style="fine-line">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1559612408-d0a79e91fe50?w=600&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Fine Line</div>
+            <div class="gname">Moth Study</div>
+            <div class="gartist">by Lena Voronova</div>
+          </div>
+        </div>
+        <div class="gitem" data-style="realism">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=700&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Realism</div>
+            <div class="gname">Lion's Gaze</div>
+            <div class="gartist">by Daniel Cruz</div>
+          </div>
+        </div>
+        <div class="gitem" data-style="japanese">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=700&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Japanese</div>
+            <div class="gname">Dragon Sleeve</div>
+            <div class="gartist">by Yuki Tanaka</div>
+          </div>
+        </div>
+        <div class="gitem" data-style="blackwork">
+          <div
+            class="gimg"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=700&q=85');
+            "
+          ></div>
+          <div class="goverlay">
+            <div class="gstyle">Blackwork</div>
+            <div class="gname">Raven & Moon</div>
+            <div class="gartist">by Marcus Steele</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STYLES -->
+    <section class="styles" id="styles">
+      <div class="styles-header reveal">
+        <div class="section-eyebrow">Specialties</div>
+        <h2 class="section-title">
+          WHAT WE<br /><span class="dim">DO BEST</span>
+        </h2>
+      </div>
+      <div class="styles-grid">
+        <div class="style-card reveal d1">
+          <div class="style-num">01</div>
+          <div class="style-name">Blackwork</div>
+          <p class="style-desc">
+            Bold, heavy lines and solid black fill. Tribal roots meet modern
+            minimalism. Permanent. Powerful. Impossible to ignore.
+          </p>
+          <div class="style-example">View Examples →</div>
+        </div>
+        <div class="style-card reveal d2">
+          <div class="style-num">02</div>
+          <div class="style-name">Realism</div>
+          <p class="style-desc">
+            Photographic precision translated into skin. Portraits, nature,
+            objects — rendered with staggering detail that stops people in their
+            tracks.
+          </p>
+          <div class="style-example">View Examples →</div>
+        </div>
+        <div class="style-card reveal d3">
+          <div class="style-num">03</div>
+          <div class="style-name">Fine Line</div>
+          <p class="style-desc">
+            Delicate, precise, and impossibly refined. Single-needle work that
+            whispers instead of shouts — and still makes a statement.
+          </p>
+          <div class="style-example">View Examples →</div>
+        </div>
+        <div class="style-card reveal d4">
+          <div class="style-num">04</div>
+          <div class="style-name">Japanese</div>
+          <p class="style-desc">
+            Centuries of tradition. Koi, dragons, waves, and cherry blossoms
+            rendered in timeless Irezumi style with modern pigments.
+          </p>
+          <div class="style-example">View Examples →</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PIECE -->
+    <section class="featured">
+      <div class="featured-img">
+        <div class="featured-img-inner"></div>
+        <div class="featured-badge">Featured Piece</div>
+      </div>
+      <div class="featured-content">
+        <div class="section-eyebrow reveal">Artist Spotlight</div>
+        <h2 class="section-title reveal">
+          THE PIECE<br /><span class="dim">THAT CHANGED</span><br />EVERYTHING
+        </h2>
+        <div class="featured-divider"></div>
+        <blockquote class="featured-quote reveal">
+          "A tattoo is a true poetic creation, and is always more than meets the
+          eye. As a tattoo is grounded on living skin, so its essence emotes a
+          poignancy unique to the mortal human condition."
+        </blockquote>
+        <div class="featured-attr reveal">— V. Vale & Andrea Juno</div>
+        <div class="featured-details reveal">
+          <p>
+            Every tattoo we create starts with a conversation. We listen to your
+            story, your vision, what you want to carry on your skin forever.
+            Then we make it better than you imagined.
+          </p>
+        </div>
+        <a href="#booking" class="featured-cta reveal">
+          Start Your Story
+          <span class="featured-cta-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ARTISTS -->
+    <section class="artists" id="artists">
+      <div class="artists-header reveal">
+        <div>
+          <div class="section-eyebrow">The Team</div>
+          <h2 class="section-title">
+            MEET THE<br /><span class="dim">ARTISTS</span>
+          </h2>
+        </div>
+        <a href="#booking" class="gallery-view-all">Book with an Artist →</a>
+      </div>
+      <div class="artists-grid">
+        <div class="artist-card reveal d1">
+          <div
+            class="artist-img"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80');
+            "
+          ></div>
+          <div class="artist-overlay">
+            <div class="artist-specialty">Blackwork · Geometric</div>
+            <div class="artist-name">Marcus Steele</div>
+            <div class="artist-bio">
+              12 years of precision blackwork and geometric mastery. Featured in
+              Inked Magazine. Waitlist: 3 months.
+            </div>
+            <a href="#booking" class="artist-ig">@marcussteele.ink →</a>
+          </div>
+        </div>
+        <div class="artist-card reveal d2">
+          <div
+            class="artist-img"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&q=80');
+            "
+          ></div>
+          <div class="artist-overlay">
+            <div class="artist-specialty">Fine Line · Botanical</div>
+            <div class="artist-name">Lena Voronova</div>
+            <div class="artist-bio">
+              Single-needle fine line specialist. Known for impossibly delicate
+              botanical and celestial work. Booking 6 weeks out.
+            </div>
+            <a href="#booking" class="artist-ig">@lena.fineline →</a>
+          </div>
+        </div>
+        <div class="artist-card reveal d3">
+          <div
+            class="artist-img"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=80');
+            "
+          ></div>
+          <div class="artist-overlay">
+            <div class="artist-specialty">Realism · Portrait</div>
+            <div class="artist-name">Daniel Cruz</div>
+            <div class="artist-bio">
+              Hyper-realist portrait and nature specialist. Every piece is a
+              permanent photograph. Tattoo Lifetime Award winner 2023.
+            </div>
+            <a href="#booking" class="artist-ig">@danielcruz.real →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+      <div class="process-header">
+        <div class="section-eyebrow" style="justify-content: center">
+          The Experience
+        </div>
+        <h2 class="section-title reveal">
+          HOW IT<br /><span class="dim">WORKS</span>
+        </h2>
+      </div>
+      <div class="process-steps">
+        <div class="pstep reveal d1">
+          <div class="pstep-num"><span class="pstep-num-text">01</span></div>
+          <div class="pstep-title">Consultation</div>
+          <p class="pstep-desc">
+            We sit down, you tell us everything. Your idea, your story, your
+            references. We ask the right questions.
+          </p>
+        </div>
+        <div class="pstep reveal d2">
+          <div class="pstep-num"><span class="pstep-num-text">02</span></div>
+          <div class="pstep-title">Custom Design</div>
+          <p class="pstep-desc">
+            Your artist drafts a custom piece built around your body, your idea,
+            and their expertise. Never generic.
+          </p>
+        </div>
+        <div class="pstep reveal d3">
+          <div class="pstep-num"><span class="pstep-num-text">03</span></div>
+          <div class="pstep-title">Session Day</div>
+          <p class="pstep-desc">
+            Comfortable studio, good music, zero judgment. We make sure the
+            experience matches the result.
+          </p>
+        </div>
+        <div class="pstep reveal d4">
+          <div class="pstep-num"><span class="pstep-num-text">04</span></div>
+          <div class="pstep-title">Aftercare</div>
+          <p class="pstep-desc">
+            We don't disappear after. Full aftercare guidance and a free
+            touch-up session included with every piece.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+      <div class="testimonials-header reveal">
+        <div>
+          <div class="section-eyebrow">Client Stories</div>
+          <h2 class="section-title">
+            WHAT THEY<br /><span class="dim">SAY</span>
+          </h2>
+        </div>
+      </div>
+      <div class="tgrid">
+        <div class="tcard reveal d1">
+          <div class="tcard-quote-mark">"</div>
+          <p class="tcard-text">
+            Marcus took my vague idea and turned it into something I get
+            compliments on every single day. I've been back three times. Won't
+            be the last.
+          </p>
+          <div class="tcard-stars">★★★★★</div>
+          <div class="tcard-author">Jamie L.</div>
+          <div class="tcard-style">Blackwork Full Sleeve</div>
+        </div>
+        <div class="tcard reveal d2">
+          <div class="tcard-quote-mark">"</div>
+          <p class="tcard-text">
+            Lena's fine line work is otherworldly. People think my tattoo is
+            printed — it's that precise. The studio is clean, the vibe is
+            immaculate.
+          </p>
+          <div class="tcard-stars">★★★★★</div>
+          <div class="tcard-author">Sofia R.</div>
+          <div class="tcard-style">Fine Line Botanical, Rib</div>
+        </div>
+        <div class="tcard reveal d3">
+          <div class="tcard-quote-mark">"</div>
+          <p class="tcard-text">
+            Daniel's portrait of my grandmother is the most important thing I
+            own. I see it every morning. It's not a tattoo — it's a memorial.
+            Absolute master.
+          </p>
+          <div class="tcard-stars">★★★★★</div>
+          <div class="tcard-author">Marcus D.</div>
+          <div class="tcard-style">Realism Portrait, Back Piece</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking" id="booking">
+      <div class="booking-left reveal">
+        <div class="booking-left-bg"></div>
+        <div
+          class="section-eyebrow"
+          style="
+            position: relative;
+            z-index: 1;
+            color: rgba(255, 255, 255, 0.7);
+          "
+        >
+          Ready?
+        </div>
+        <h2 class="booking-left-title">
+          YOUR<br />SKIN.<br />YOUR<br />STORY.
+        </h2>
+        <p class="booking-left-sub">
+          Spots fill up fast. Our artists are booked weeks in advance. Don't
+          wait — reach out now and let's start building something permanent
+          together.
+        </p>
+      </div>
+      <div class="booking-right">
+        <div class="booking-form-title reveal">BOOK A SESSION</div>
+        <div class="booking-form-sub reveal">
+          We'll respond within 24 hours to confirm your consultation.
+        </div>
+        <form class="bform" onsubmit="handleBook(event)">
+          <div class="brow">
+            <div class="bg">
+              <label>First Name</label>
+              <input type="text" placeholder="Alex" />
+            </div>
+            <div class="bg">
+              <label>Last Name</label>
+              <input type="text" placeholder="Rivera" />
+            </div>
+          </div>
+          <div class="bg">
+            <label>Email</label>
+            <input type="email" placeholder="you@email.com" />
+          </div>
+          <div class="brow">
+            <div class="bg">
+              <label>Preferred Artist</label>
+              <select>
+                <option value="" disabled selected>Choose artist</option>
+                <option>Marcus Steele — Blackwork</option>
+                <option>Lena Voronova — Fine Line</option>
+                <option>Daniel Cruz — Realism</option>
+                <option>No preference</option>
+              </select>
+            </div>
+            <div class="bg">
+              <label>Tattoo Style</label>
+              <select>
+                <option value="" disabled selected>Select style</option>
+                <option>Blackwork</option>
+                <option>Fine Line</option>
+                <option>Realism / Portrait</option>
+                <option>Japanese / Irezumi</option>
+                <option>Neo-Traditional</option>
+                <option>Geometric</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+          <div class="bg">
+            <label>Placement &amp; Size</label>
+            <input type="text" placeholder="e.g. Right forearm, fist-sized" />
+          </div>
+          <div class="bg">
+            <label>Describe Your Idea</label>
+            <textarea
+              placeholder="Tell us what you have in mind. References, meaning, vibe — anything helps..."
+            ></textarea>
+          </div>
+          <button type="submit" class="bsubmit">
+            Send Request — Let's Make Art →
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-main">
+        <div>
+          <div class="footer-brand-logo">INK<span>WELL</span></div>
+          <p class="footer-tagline">
+            Custom tattoo studio. Eight resident artists. One obsession:
+            permanent art that outlives everything.
+          </p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Navigate</div>
+          <ul>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#styles">Styles</a></li>
+            <li><a href="#artists">Artists</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#booking">Booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Studio</div>
+          <ul>
+            <li><a href="#">Hours: Tue–Sat 11–8</a></li>
+            <li><a href="#">123 Dark Alley, Brooklyn</a></li>
+            <li><a href="#">studio@inkwell.com</a></li>
+            <li><a href="#">+1 (555) 999-0000</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Policies</div>
+          <ul>
+            <li><a href="#">Booking Policy</a></li>
+            <li><a href="#">Aftercare Guide</a></li>
+            <li><a href="#">Touch-Up Policy</a></li>
+            <li><a href="#">Deposit Info</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2025 INKWELL TATTOO STUDIO — ALL RIGHTS RESERVED
+        </div>
+        <div class="footer-socials">
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">Pinterest</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
